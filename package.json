@@ -1,0 +1,12 @@
+{
+  "name": "stock-price-refactoring-exercise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A working JavaScript application for a live refactoring exercise.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
